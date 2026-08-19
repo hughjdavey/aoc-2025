@@ -15,6 +15,6 @@ class Day7Test {
 
     @Test
     fun testPartTwo() {
-        assertThat(day.partTwo(), `is`(40))
+        assertThat(day.partTwo(), `is`(40L))
     }
 }
